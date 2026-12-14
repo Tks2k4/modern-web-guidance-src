@@ -188,7 +188,12 @@ window.__featuresMapping = {
   "rating": [
     "meter",
     "input-range",
-    "tmp-customizable-select-listbox"
+    "attr",
+    "masks",
+    "nesting",
+    "light-dark",
+    "round-mod-rem",
+    "dir-pseudo"
   ],
   "required-field-feedback": [
     "user-pseudos"
@@ -273,6 +278,9 @@ window.__featuresMapping = {
     "autonomous-custom-elements",
     "shadow-dom",
     "declarative-shadow-dom"
+  ],
+  "binary-base64-hex-conversion": [
+    "uint8array-base64-hex"
   ],
   "calculate-event-differentials": [
     "temporal",
@@ -417,7 +425,8 @@ window.__featuresMapping = {
     "template-for",
     "html-setters",
     "html-streaming-setters",
-    "html-processing-instructions"
+    "html-processing-instructions",
+    "sanitizer"
   ],
   "resolution-optimized-pseudo-elements": [
     "image-set"
@@ -1152,7 +1161,9 @@ window.__featuresMapping = {
     "border-shape",
     "corner-shape",
     "border-radius",
-    "shapes-polygon-round"
+    "shapes-polygon-round",
+    "shape-function",
+    "random-function"
   ],
   "equal-width-text-lines": [
     "text-fit",
